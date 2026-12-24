@@ -144,7 +144,7 @@
             <div class="w-16 h-[1.5px] bg-gold mx-auto mb-5"></div>
 
             <p class="text-sm sm:text-base text-muted max-w-lg mx-auto leading-relaxed">
-                Parabéns você foi selecionada por nossa empresa para uma saída! Suas preferências são essenciais para nossa equipe garantir um role impecável, confortável e sem imprevistos.
+                Parabéns, você foi selecionada por nossa empresa para uma saída! Suas preferências são essenciais para nossa equipe garantir um rolê impecável, confortável e sem imprevistos.
             </p>
         </header>
 
@@ -155,51 +155,67 @@
             <section id="sec-horario" class="bg-white/80 backdrop-blur-sm rounded-2xl p-5 sm:p-7 border border-gold/25 shadow-sm">
                 <div class="flex items-baseline justify-between gap-2 mb-1">
                     <span class="text-[11px] tracking-[0.18em] uppercase text-gold font-bold">Etapa 01</span>
-                    <span class="text-[11px] text-muted italic">Seleção única</span>
+                    <span class="text-[11px] text-muted italic">Múltipla escolha</span>
                 </div>
                 <h2 class="font-serif text-xl sm:text-2xl font-semibold text-charcoal mb-4">
-                    Horário Preferível para o Encontro
+                    Horário Preferível para a Saída
                 </h2>
                 <div class="space-y-3">
                     <label class="block cursor-pointer">
-                        <input type="radio" name="horario" value="Café da manhã (só se a senhorita quiser acordar cedo na folga)" class="option-input sr-only">
+                        <input type="checkbox" name="horario" value="Café da manhã (só se a senhorita quiser acordar cedo na folga)" class="option-input sr-only">
                         <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-full border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <span class="indicator-check w-2 h-2 rounded-full bg-white opacity-0 scale-50 transition-all"></span>
+                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
+                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                             </span>
                             <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Café da manhã <span class="text-muted">(só se a senhorita quiser acordar cedo na folga)</span></span>
                         </div>
                     </label>
 
                     <label class="block cursor-pointer">
-                        <input type="radio" name="horario" value="Almoço (👍🏼)" class="option-input sr-only">
+                        <input type="checkbox" name="horario" value="Almoço (👍🏼)" class="option-input sr-only">
                         <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-full border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <span class="indicator-check w-2 h-2 rounded-full bg-white opacity-0 scale-50 transition-all"></span>
+                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
+                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                             </span>
                             <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Almoço <span class="text-muted">(👍🏼)</span></span>
                         </div>
                     </label>
 
                     <label class="block cursor-pointer">
-                        <input type="radio" name="horario" value="Pós-missa (tô prometendo isso a tempos em)" class="option-input sr-only">
+                        <input type="checkbox" name="horario" value="Pós-missa (tô prometendo isso a tempos em)" class="option-input sr-only">
                         <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-full border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <span class="indicator-check w-2 h-2 rounded-full bg-white opacity-0 scale-50 transition-all"></span>
+                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
+                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                             </span>
                             <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Pós-missa <span class="text-muted">(tô prometendo isso a tempos em)</span></span>
                         </div>
                     </label>
 
                     <label class="block cursor-pointer">
-                        <input type="radio" name="horario" value='Jantar (se a "Bela Adormecida" não apagar antes)' class="option-input sr-only">
+                        <input type="checkbox" name="horario" value='Jantar (se a "Bela Adormecida" não apagar antes)' class="option-input sr-only">
                         <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-full border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <span class="indicator-check w-2 h-2 rounded-full bg-white opacity-0 scale-50 transition-all"></span>
+                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
+                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                             </span>
                             <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Jantar <span class="text-muted">(se a "Bela Adormecida" não apagar antes)</span></span>
                         </div>
                     </label>
+
+                    <!-- Outro Horário -->
+                    <div>
+                        <label class="block cursor-pointer">
+                            <input type="checkbox" id="chk-horario-outro" name="horario" value="Outro" class="option-input sr-only">
+                            <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
+                                <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
+                                    <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                </span>
+                                <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Outro <span class="text-muted">(sugira o horário ideal):</span></span>
+                            </div>
+                        </label>
+                        <div id="wrap-horario-outro" class="hidden mt-2 pl-2">
+                            <input type="text" id="input-horario-outro" placeholder="Qual outro horário fica melhor pra você?" class="w-full px-4 py-3 rounded-xl border border-gold/50 bg-white text-sm text-charcoal placeholder:text-muted/60 focus:outline-none focus:border-wine focus:ring-1 focus:ring-wine transition">
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -215,218 +231,12 @@
                 <div class="space-y-3">
                     <!-- Opções checkbox -->
                     <label class="block cursor-pointer">
-                        <input type="checkbox" name="atividades" value="Caminhada (não acho seu estilo mas ok)" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Caminhada <span class="text-muted">(não acho seu estilo mas ok)</span></span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="atividades" value="Shopping e cinema (ou maratona de mentalista \ 2027 tá aí já)" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Shopping e cinema <span class="text-muted">(ou maratona de mentalista \ 2027 tá aí já)</span></span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="atividades" value="Ler algum livro juntos (da escolha da senhorita, leio até seus Dark😑)" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Ler algum livro juntos <span class="text-muted">(da escolha da senhorita, leio até seus Dark😑)</span></span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="atividades" value="Museu (não sei se é sua cara tbm)" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Museu <span class="text-muted">(não sei se é sua cara tbm)</span></span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="atividades" value="Um dia em algum parque/ rolê ao ar livre" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Um dia em algum parque/ rolê ao ar livre</span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="atividades" value="Escape room" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Escape room</span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="atividades" value="Café superfaturado (preferencialmente o Zucca já que a senhorita já conhece)" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Café superfaturado <span class="text-muted">(preferencialmente o Zucca já que a senhorita já conhece)</span></span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="atividades" value="Surpresa (escolha do Enzo/ por sua conta e risco)" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Surpresa <span class="text-muted">(escolha do Enzo/ por sua conta e risco)</span></span>
-                        </div>
-                    </label>
-
-                    <!-- Outra Atividade -->
-                    <div>
-                        <label class="block cursor-pointer">
-                            <input type="checkbox" id="chk-atividade-outra" name="atividades" value="Outra" class="option-input sr-only">
-                            <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                                <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                    <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                </span>
-                                <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Outra <span class="text-muted">(pastel de feira, assistir corrida de F1...):</span></span>
-                            </div>
-                        </label>
-                        <div id="wrap-atividade-outra" class="hidden mt-2 pl-2">
-                            <input type="text" id="input-atividade-outra" placeholder="Digite sua sugestão de rolê..." class="w-full px-4 py-3 rounded-xl border border-gold/50 bg-white text-sm text-charcoal placeholder:text-muted/60 focus:outline-none focus:border-wine focus:ring-1 focus:ring-wine transition">
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- 3. COMIDA -->
-            <section id="sec-comida" class="bg-white/80 backdrop-blur-sm rounded-2xl p-5 sm:p-7 border border-gold/25 shadow-sm">
-                <div class="flex items-baseline justify-between gap-2 mb-1">
-                    <span class="text-[11px] tracking-[0.18em] uppercase text-gold font-bold">Etapa 03</span>
-                    <span class="text-[11px] text-muted italic">Múltipla escolha</span>
-                </div>
-                <h2 class="font-serif text-xl sm:text-2xl font-semibold text-charcoal mb-4">
-                    Comida
-                </h2>
-                <div class="space-y-3">
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="comida" value="Japonês e poke" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Japonês e poke</span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="comida" value="Italiana (massa — a resposta óbvia)" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Italiana <span class="text-muted">(massa — a resposta óbvia)</span></span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="comida" value="Americana (lanche / hot dog)" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Americana <span class="text-muted">(lanche / hot dog)</span></span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="comida" value="Indiana" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Indiana</span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="comida" value="Tailandesa" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Tailandesa</span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="checkbox" name="comida" value="Escolha do Enzo" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Escolha do Enzo</span>
-                        </div>
-                    </label>
-
-                    <!-- Outra Comida -->
-                    <div>
-                        <label class="block cursor-pointer">
-                            <input type="checkbox" id="chk-comida-outra" name="comida" value="Outra" class="option-input sr-only">
-                            <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                                <span class="indicator-dot mt-0.5 w-5 h-5 rounded-md border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                    <svg class="indicator-check w-3.5 h-3.5 text-white opacity-0 scale-50 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                </span>
-                                <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Outra <span class="text-muted">(e com Monster liberado):</span></span>
-                            </div>
-                        </label>
-                        <div id="wrap-comida-outra" class="hidden mt-2 pl-2">
-                            <input type="text" id="input-comida-outra" placeholder="Qual comida ou sabor de Monster?" class="w-full px-4 py-3 rounded-xl border border-gold/50 bg-white text-sm text-charcoal placeholder:text-muted/60 focus:outline-none focus:border-wine focus:ring-1 focus:ring-wine transition">
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- 4. NÍVEL DE ELEGÂNCIA -->
-            <section id="sec-elegancia" class="bg-white/80 backdrop-blur-sm rounded-2xl p-5 sm:p-7 border border-gold/25 shadow-sm">
-                <div class="flex items-baseline justify-between gap-2 mb-1">
-                    <span class="text-[11px] tracking-[0.18em] uppercase text-gold font-bold">Etapa 04</span>
-                    <span class="text-[11px] text-muted italic">Seleção única</span>
-                </div>
-                <h2 class="font-serif text-xl sm:text-2xl font-semibold text-charcoal mb-4">
-                    Nível de Elegância
-                </h2>
-                <div class="space-y-3">
-                    <label class="block cursor-pointer">
-                        <input type="radio" name="elegancia" value="Pijama (modo conforto máximo)" class="option-input sr-only">
+                        <input type="radio" name="elegancia" value="Arrumadinho (que dê pra postar foto)" class="option-input sr-only">
                         <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
                             <span class="indicator-dot mt-0.5 w-5 h-5 rounded-full border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
                                 <span class="indicator-check w-2 h-2 rounded-full bg-white opacity-0 scale-50 transition-all"></span>
                             </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Pijama <span class="text-muted">(modo conforto máximo)</span></span>
-                        </div>
-                    </label>
-
-                    <label class="block cursor-pointer">
-                        <input type="radio" name="elegancia" value="Arrumadinho (que de pra postar foto)" class="option-input sr-only">
-                        <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
-                            <span class="indicator-dot mt-0.5 w-5 h-5 rounded-full border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
-                                <span class="indicator-check w-2 h-2 rounded-full bg-white opacity-0 scale-50 transition-all"></span>
-                            </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Arrumadinho <span class="text-muted">(que de pra postar foto)</span></span>
+                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Arrumadinho <span class="text-muted">(que dê pra postar foto)</span></span>
                         </div>
                     </label>
 
@@ -451,12 +261,12 @@
                     </label>
 
                     <label class="block cursor-pointer">
-                        <input type="radio" name="elegancia" value='Roupa classica ("skin premium")' class="option-input sr-only">
+                        <input type="radio" name="elegancia" value='Roupa clássica ("skin premium")' class="option-input sr-only">
                         <div class="option-card flex items-start gap-3.5 p-4 rounded-xl border border-gold/30 bg-ivory/40 hover:border-gold">
                             <span class="indicator-dot mt-0.5 w-5 h-5 rounded-full border-2 border-gold/70 shrink-0 flex items-center justify-center transition-colors">
                                 <span class="indicator-check w-2 h-2 rounded-full bg-white opacity-0 scale-50 transition-all"></span>
                             </span>
-                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Roupa classica <span class="text-muted">("skin premium")</span></span>
+                            <span class="text-sm sm:text-[15px] text-charcoal leading-snug">Roupa clássica <span class="text-muted">("skin premium")</span></span>
                         </div>
                     </label>
                 </div>
@@ -574,7 +384,7 @@
                                 <span class="text-sm sm:text-[15px] text-charcoal leading-relaxed">
                                     Prefiro ir sozinha (o destino será revelado até no máximo
                                     <input type="number" id="input-horas" min="1" max="72" placeholder="X" class="inline-block w-14 mx-1 px-2 py-0.5 text-center rounded-lg border border-gold/60 bg-white text-wine font-semibold text-sm focus:outline-none focus:border-wine focus:ring-1 focus:ring-wine" onclick="document.getElementById('rad-sozinha').checked = true; toggleTransporteInputs();">
-                                    horas antes do início do encontro)
+                                    horas antes do início da saída)
                                 </span>
                             </div>
                         </label>
@@ -591,7 +401,7 @@
                     </svg>
                 </button>
                 <p class="text-center text-xs text-muted mt-3">
-                    Ao confirmar, nossa equipe emitirá seu comprovante oficial para envio imediato. Junto com o comprovante confirme a data com nosso desenvolvedor.
+                    Ao confirmar, nossa equipe emitirá seu comprovante oficial para envio imediato. Junto com o comprovante, confirme a data com nosso desenvolvedor.
                 </p>
             </div>
         </form>
@@ -682,6 +492,10 @@
             const btnEdit = document.getElementById('btn-edit');
 
             // Campos condicionais
+            const chkHorarioOutro = document.getElementById('chk-horario-outro');
+            const wrapHorarioOutro = document.getElementById('wrap-horario-outro');
+            const inputHorarioOutro = document.getElementById('input-horario-outro');
+
             const chkAtividadeOutra = document.getElementById('chk-atividade-outra');
             const wrapAtividadeOutra = document.getElementById('wrap-atividade-outra');
             const inputAtividadeOutra = document.getElementById('input-atividade-outra');
@@ -720,7 +534,16 @@
                 }, 3200);
             }
 
-            // Toggle de campos "Outra"
+            // Toggle de campos "Outro" / "Outra"
+            chkHorarioOutro.addEventListener('change', () => {
+                if (chkHorarioOutro.checked) {
+                    wrapHorarioOutro.classList.remove('hidden');
+                    inputHorarioOutro.focus();
+                } else {
+                    wrapHorarioOutro.classList.add('hidden');
+                }
+            });
+
             chkAtividadeOutra.addEventListener('change', () => {
                 if (chkAtividadeOutra.checked) {
                     wrapAtividadeOutra.classList.remove('hidden');
@@ -788,13 +611,21 @@
             form.addEventListener('submit', (e) => {
                 e.preventDefault();
 
-                // 1. Horário
-                const horarioEl = form.querySelector('input[name="horario"]:checked');
-                if (!horarioEl) {
-                    showToast('Por favor, selecione o horário preferível para o encontro.');
+                // 1. Horário (múltipla escolha)
+                const horarioEls = Array.from(form.querySelectorAll('input[name="horario"]:checked'));
+                if (horarioEls.length === 0) {
+                    showToast('Por favor, selecione pelo menos um horário preferível para o encontro.');
                     scrollToSection('sec-horario');
                     return;
                 }
+
+                const horarioList = horarioEls.map((el) => {
+                    if (el.value === 'Outro') {
+                        const custom = inputHorarioOutro.value.trim();
+                        return custom ? `Outro: ${custom}` : 'Outro (a combinar)';
+                    }
+                    return el.value;
+                });
 
                 // 2. Atividades
                 const atividadesEls = Array.from(form.querySelectorAll('input[name="atividades"]:checked'));
@@ -860,92 +691,6 @@
                         : 'Enzo vem buscar (endereço a informar no privado)';
                 } else {
                     const horas = inputHoras.value.trim() || 'X';
-                    transporteTexto = `Prefiro ir sozinha (destino revelado até no máximo ${horas}h antes do encontro)`;
+                    transporteTexto = `Prefiro ir sozinha (destino revelado até no máximo ${horas}h antes do início da saída)`;
                 }
-
-                // Montar resumo visual no comprovante
-                const summaryItems = [
-                    { label: 'Horário Preferível', value: horarioEl.value },
-                    { label: 'Atividades', value: atividadesList.join(' • ') },
-                    { label: 'Comida', value: comidaList.join(' • ') },
-                    { label: 'Nível de Elegância', value: eleganciaEl.value },
-                    { label: 'Cumprimento', value: cumprimentoEl.value },
-                    { label: 'Transporte', value: transporteTexto }
-                ];
-
-                receiptSummary.innerHTML = summaryItems.map(item => `
-                    <div>
-                        <span class="block text-[11px] uppercase tracking-wider text-gold font-bold mb-0.5">${item.label}</span>
-                        <p class="text-charcoal font-medium leading-snug">${escapeHtml(item.value)}</p>
-                    </div>
-                `).join('');
-
-                // Montar texto formatado para WhatsApp e Copiar
-                formattedSummaryText = [
-                    `✨ *HARUO CONCIERGE & ENCONTROS* ✨`,
-                    `📋 *Comprovante de Reserva Oficial*`,
-                    `🔖 *Protocolo:* ${protocolCode} — CONFIRMADO`,
-                    ``,
-                    `⏰ *Horário:* ${horarioEl.value}`,
-                    `🎯 *Atividades:* ${atividadesList.join(', ')}`,
-                    `🍽️ *Comida:* ${comidaList.join(', ')}`,
-                    `👔 *Nível de Elegância:* ${eleganciaEl.value}`,
-                    `🤝 *Cumprimento:* ${cumprimentoEl.value}`,
-                    `🔒 *Cláusula Obrigatória:* Beijar sua mão é inegociável pro meu cavalheirismo`,
-                    `🚗 *Transporte:* ${transporteTexto}`,
-                    ``,
-                    `_Emitido pelo Departamento de Logística e Cavalheirismo._`
-                ].join('\n');
-
-                // Atualizar link do WhatsApp
-                btnWhatsapp.href = `https://wa.me/?text=${encodeURIComponent(formattedSummaryText)}`;
-
-                // Alternar telas
-                form.classList.add('hidden');
-                receiptView.classList.remove('hidden');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            });
-
-            // Botão Copiar Resumo (compatível com iFrame via execCommand)
-            btnCopy.addEventListener('click', () => {
-                try {
-                    const tempTextarea = document.createElement('textarea');
-                    tempTextarea.value = formattedSummaryText;
-                    tempTextarea.setAttribute('readonly', '');
-                    tempTextarea.style.position = 'absolute';
-                    tempTextarea.style.left = '-9999px';
-                    document.body.appendChild(tempTextarea);
-                    tempTextarea.select();
-                    document.execCommand('copy');
-                    document.body.removeChild(tempTextarea);
-
-                    btnCopyText.textContent = 'Copiado!';
-                    showToast('Resumo copiado para a área de transferência!');
-                    setTimeout(() => {
-                        btnCopyText.textContent = 'Copiar resumo';
-                    }, 2200);
-                } catch (err) {
-                    showToast('Não foi possível copiar automaticamente. Use o botão do WhatsApp!');
-                }
-            });
-
-            // Botão Alterar Respostas
-            btnEdit.addEventListener('click', () => {
-                receiptView.classList.add('hidden');
-                form.classList.remove('hidden');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            });
-
-            // Helper para escapar HTML no resumo
-            function escapeHtml(str) {
-                return str
-                    .replace(/&/g, '&amp;')
-                    .replace(/</g, '&lt;')
-                    .replace(/>/g, '&gt;')
-                    .replace(/"/g, '&quot;')
-                    .replace(/'/g, '&#039;');
-            }
-        })();
-    </script>
-</body>
-</html>
+// ... existing code ... -->
